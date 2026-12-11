@@ -1,4 +1,4 @@
-/* Арина, тренер FYSM — v12: вариант «Ночь и лимон» из v11 (выбор Макса 11.12) без полосок и клетки.
+/* Арина, тренер FYSM — v12.1 (v12 + новые превью ссылки и значок вкладки, исправлен узкий телефон 360 px). Основа — v12: вариант «Ночь и лимон» из v11 (выбор Макса 11.12) без полосок и клетки.
    Почти чёрный фон, лимонный, сирень; Unbounded + Golos Text; фото в окошках; обводка и жёсткие тени. */
 :root {
   --ease: cubic-bezier(.22, .8, .24, 1);
@@ -444,4 +444,16 @@ body { font-synthesis: none; }
   .win--1 { left: 18%; width: 56%; }
   .win--2 { width: 42%; }
   .win--3 { width: 36%; }
+}
+
+/* v12.1: узкие телефоны (360 px) — в v12 была прокрутка вбок */
+.about > *, .tickets > * { min-width: 0; }
+@media (max-width: 400px) {
+  .bignum b { font-size: 38px; }
+  .bar__in { gap: 8px; padding-left: 16px; padding-right: 16px; }
+  .bar__end { gap: 8px; }
+  .bar .brand__name { font-size: 19px; }
+  .menu-btn { padding: 8px 12px; gap: 8px; }
+  .ticket { padding: 28px 22px 26px; }
+  .ticket h3 { font-size: 24px; }
 }
