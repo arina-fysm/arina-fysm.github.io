@@ -3,60 +3,6 @@
   var body = document.body;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- флажки ---------- */
-  var COLORS = ['#ff8fc4', '#7cc6ff', '#ffd84d', '#ff7b3a', '#b9a2ff', '#8ff0d2'];
-  var NS = 'http://www.w3.org/2000/svg';
-  var garland = document.querySelector('[data-garland]');
-
-  function buildGarland() {
-    if (!garland) return;
-    var W = garland.clientWidth;
-    var phone = W < 700;
-    var top = document.querySelector('[data-top]');
-    var y0 = top ? top.offsetTop + top.offsetHeight + (phone ? 4 : 8) : (phone ? 40 : 46);   // натянута ниже шапки
-    var sag = phone ? 28 : 52;         // провис в середине
-    var step = phone ? 34 : 56;
-    var fw = phone ? 22 : 30, fh = phone ? 28 : 38;
-    var H = y0 + sag + fh + 10;
-    garland.style.height = H + 'px';
-
-    var y = function (x) { var t = 2 * x / W - 1; return y0 + sag * (1 - t * t); };
-    var svg = document.createElementNS(NS, 'svg');
-    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
-
-    var d = 'M0 ' + y(0).toFixed(1);
-    for (var x = 10; x <= W; x += 10) d += ' L' + x + ' ' + y(x).toFixed(1);
-    var path = document.createElementNS(NS, 'path');
-    path.setAttribute('d', d);
-    svg.appendChild(path);
-
-    var n = Math.floor((W - step) / step);
-    var start = (W - (n - 1) * step) / 2;
-    for (var i = 0; i < n; i++) {
-      var fx = start + i * step;
-      var t = 2 * fx / W - 1;
-      var slope = -2 * sag * t * (2 / W);
-      var ang = Math.atan(slope) * 180 / Math.PI;
-      var outer = document.createElementNS(NS, 'g');
-      outer.setAttribute('transform', 'translate(' + fx.toFixed(1) + ' ' + y(fx).toFixed(1) + ') rotate(' + ang.toFixed(1) + ')');
-      var g = document.createElementNS(NS, 'g');
-      g.setAttribute('class', 'flag');
-      g.style.setProperty('--sd', (-(i * 0.37) % 3.4).toFixed(2) + 's');
-      var poly = document.createElementNS(NS, 'polygon');
-      poly.setAttribute('points', (-fw / 2) + ',0 ' + (fw / 2) + ',0 0,' + fh);
-      poly.setAttribute('fill', COLORS[i % COLORS.length]);
-      poly.style.setProperty('--fd', (0.04 * i).toFixed(2) + 's');
-      g.appendChild(poly);
-      outer.appendChild(g);
-      svg.appendChild(outer);
-    }
-    garland.innerHTML = '';
-    garland.appendChild(svg);
-  }
-  buildGarland();
-  var rt;
-  window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(buildGarland, 120); });
-
   /* ---------- появление ---------- */
   function go() {
     if (body.classList.contains('is-in')) return;
@@ -88,18 +34,9 @@
     if (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14)) return few;
     return many;
   }
+  // строка на первом экране: «набор до 15 декабря», после срока — «набор закрыт» (v10: дата вместо «ещё N дней», чтобы не спорить с отсчётом в ретрите)
   function tick() {
-    var left = END - new Date();
-    var text;
-    if (left <= 0) text = 'набор закрыт';
-    else {
-      var days = Math.ceil(left / 86400000);
-      if (left >= 86400000) text = 'ещё ' + days + ' ' + plural(days, 'день', 'дня', 'дней');
-      else {
-        var h = Math.max(1, Math.ceil(left / 3600000));
-        text = 'ещё ' + h + ' ' + plural(h, 'час', 'часа', 'часов');
-      }
-    }
+    var text = END - new Date() <= 0 ? 'закрыт' : 'до\u00a015\u00a0декабря';
     document.querySelectorAll('[data-countdown]').forEach(function (el) { el.textContent = text; });
   }
   tick();

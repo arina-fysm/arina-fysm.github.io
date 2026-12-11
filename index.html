@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Арина, тренер FYSM: онлайн-йога для спины</title>
 <meta name="description" content="Онлайн-йога по методу FYSM для осанки, поясницы и шеи. Один на один или вдвоём. Новогодний йога-ретрит в Чиангмае 29.12–02.01.">
+<meta name="theme-color" content="#121019">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://arina-fysm.github.io/">
 <meta property="og:type" content="website">
@@ -19,22 +20,21 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=IBM+Plex+Mono:wght@400;500&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <svg width="0" height="0" class="defs" aria-hidden="true">
   <defs>
     <symbol id="star" viewBox="0 0 100 100"><path d="M50 4l13.6 29.3 32 3.7-23.7 21.8 6.4 31.6L50 74.6 21.7 90.4l6.4-31.6L4.4 37l32-3.7z"/></symbol>
-    <symbol id="burst" viewBox="0 0 100 100"><path d="M50 2l7.4 12.8 13.4-6.3 1.2 14.7 14.7 1.2-6.3 13.4L93.2 45l-11.1 9.6 8.4 12.1-14.3 3.6 1.6 14.7-14-4.7-6.5 13.2L50 83.2 42.1 93.5l-6.5-13.2-14 4.7 1.6-14.7-14.3-3.6 8.4-12.1L6.8 45l12.8-7.2-6.3-13.4 14.7-1.2 1.2-14.7 13.4 6.3z"/></symbol>
-    <symbol id="arr" viewBox="0 0 24 24"><path d="M3 12.6c4.6-.7 10-1 16.6-.5" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/><path d="M13.6 6.4c2.1 2.3 4 4.1 6.2 5.7-2.4 1.5-4.4 3.4-6.1 5.6" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="arr" viewBox="0 0 24 24"><path d="M4 12h15M13.5 6.5 19 12l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   </defs>
 </svg>
 
 <!-- закреплённая шапка: выезжает после начала прокрутки, у финала прячется -->
 <div class="bar" data-bar>
   <div class="bar__in">
-    <a class="brand" href="#top"><span class="brand__star" aria-hidden="true"><svg><use href="#star"/></svg></span><span class="brand__name">Арина</span><span class="brand__what">йога FYSM онлайн</span></a>
+    <a class="brand" href="#top"><svg class="brand__star" aria-hidden="true"><use href="#star"/></svg><span class="brand__name">Арина</span><span class="brand__what">йога для спины, FYSM</span></a>
     <nav class="nav" aria-label="Разделы">
       <a href="#requests">Что даёт йога</a>
       <a href="#about">Обо мне</a>
@@ -44,9 +44,7 @@
       <a href="#faq">Вопросы</a>
     </nav>
     <div class="bar__end">
-      <a class="soc soc--icon" href="https://instagram.com/arisooul" aria-label="Instagram @arisooul"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="dot" cx="17.3" cy="6.7" r="1"/></svg></a>
-      <a class="soc soc--icon" href="https://t.me/Arissh10" aria-label="Telegram"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4.5 3.6 11.2c-.9.4-.9 1.6 0 1.9l4.3 1.4 1.7 5.2c.2.7 1.1.9 1.6.4l2.5-2.4 4.4 3.2c.6.4 1.4.1 1.6-.6L22.3 5.8c.2-.9-.6-1.6-1.3-1.3Z"/><path d="m8 14.4 9.4-6.6-6.9 8"/></svg></a>
-      <a class="btn btn--small" href="https://t.me/Arissh10"><span class="lbl-long">пробное занятие</span><span class="lbl-short">пробное</span> <svg class="btn__ar" aria-hidden="true"><use href="#arr"/></svg></a>
+      <a class="btn btn--small" href="https://t.me/Arissh10"><span class="lbl-long">Пробное занятие</span><span class="lbl-short">Пробное</span></a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-menu-btn><span class="menu-btn__lines" aria-hidden="true"></span><span class="menu-btn__label">Меню</span></button>
     </div>
   </div>
@@ -56,31 +54,22 @@
 <div class="menu" id="menu" hidden data-menu>
   <nav class="menu__nav" aria-label="Разделы">
     <a href="#requests">Что даёт йога</a>
-      <a href="#about">Обо мне</a>
-      <a href="#cases">Кейсы</a>
-      <a href="#formats">Форматы и&nbsp;цены</a>
-      <a href="#retreat">Ретрит</a>
-      <a href="#faq">Вопросы</a>
+    <a href="#about">Обо мне</a>
+    <a href="#cases">Кейсы</a>
+    <a href="#formats">Форматы и&nbsp;цены</a>
+    <a href="#retreat">Ретрит</a>
+    <a href="#faq">Вопросы</a>
   </nav>
   <p class="menu__soc">
     <a class="soc" href="https://instagram.com/arisooul"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="dot" cx="17.3" cy="6.7" r="1"/></svg><span>Instagram @arisooul</span></a>
-    <a class="soc" href="https://t.me/Arissh10"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4.5 3.6 11.2c-.9.4-.9 1.6 0 1.9l4.3 1.4 1.7 5.2c.2.7 1.1.9 1.6.4l2.5-2.4 4.4 3.2c.6.4 1.4.1 1.6-.6L22.3 5.8c.2-.9-.6-1.6-1.3-1.3Z"/><path d="m8 14.4 9.4-6.6-6.9 8"/></svg><span>Telegram</span></a>
+    <a class="soc" href="https://t.me/Arissh10"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4.5 3.6 11.2c-.9.4-.9 1.6 0 1.9l4.3 1.4 1.7 5.2c.2.7 1.1.9 1.6.4l2.5-2.4 4.4 3.2c.6.4 1.4.1 1.6-.6L22.3 5.8c.2-.9-.6-1.6-1.3-1.3Z"/><path d="m8 14.4 9.4-6.6-6.9 8"/></svg><span>Telegram @Arissh10</span></a>
   </p>
 </div>
 
 <!-- ============ 1. ПЕРВЫЙ ЭКРАН ============ -->
-<header class="hero paper" id="top">
-  <div class="garland" data-garland aria-hidden="true"></div>
-
-  <span class="spark spark--1" data-p="0.6" aria-hidden="true"><svg><use href="#star"/></svg></span>
-  <span class="spark spark--2" data-p="1.1" aria-hidden="true"><svg><use href="#star"/></svg></span>
-  <span class="spark spark--3" data-p="0.4" aria-hidden="true"><svg><use href="#star"/></svg></span>
-  <span class="spark spark--4" data-p="0.9" aria-hidden="true"><svg><use href="#star"/></svg></span>
-  <span class="spark spark--5" data-p="0.7" aria-hidden="true"><svg><use href="#star"/></svg></span>
-  <span class="spark spark--6" data-p="1.3" aria-hidden="true"><svg><use href="#star"/></svg></span>
-
-  <div class="top" data-top>
-    <a class="brand" href="#top"><span class="brand__star" aria-hidden="true"><svg><use href="#star"/></svg></span><span class="brand__name">Арина</span><span class="brand__what">йога FYSM онлайн</span></a>
+<header class="hero" id="top">
+  <div class="top">
+    <a class="brand" href="#top"><svg class="brand__star" aria-hidden="true"><use href="#star"/></svg><span class="brand__name">Арина</span><span class="brand__what">йога для спины, FYSM</span></a>
     <nav class="nav" aria-label="Разделы">
       <a href="#requests">Что даёт йога</a>
       <a href="#about">Обо мне</a>
@@ -98,58 +87,41 @@
 
   <div class="hero__grid">
     <div class="hero__text">
-      <p class="pill pill--tilt-l in d1">йога для спины, онлайн из Таиланда</p>
-
-      <div class="name" aria-label="Арина">
-        <span class="bead bead--1" aria-hidden="true"><svg><use href="#star"/></svg><b>А</b></span>
-        <span class="bead bead--2" aria-hidden="true"><svg><use href="#star"/></svg><b>Р</b></span>
-        <span class="bead bead--3" aria-hidden="true"><svg><use href="#star"/></svg><b>И</b></span>
-        <span class="bead bead--4" aria-hidden="true"><svg><use href="#star"/></svg><b>Н</b></span>
-        <span class="bead bead--5" aria-hidden="true"><svg><use href="#star"/></svg><b>А</b></span>
+      <p class="kicker in d1">Онлайн из&nbsp;Таиланда, тренер FYSM</p>
+      <h1 class="title in d2">Спина без боли<br>за&nbsp;<span class="gold">2–3&nbsp;месяца</span></h1>
+      <p class="lead in d3">Если заниматься регулярно. Онлайн-йога по&nbsp;методу FYSM для осанки, поясницы и&nbsp;шеи.</p>
+      <div class="cta in d4">
+        <a class="btn" href="https://t.me/Arissh10">Записаться на&nbsp;пробное занятие</a>
+        <p class="cta__note">один на&nbsp;один со&nbsp;мной, $40</p>
       </div>
-      <p class="hand in d3">тренер FYSM</p>
-
-      <h1 class="title in d4">Спина без боли<br>за&nbsp;<span class="mark">2–3&nbsp;месяца<svg class="mark__line" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 13c40-7 82-9 128-6s92 6 166-3"/></svg></span></h1>
-      <p class="lead in d5">Если заниматься регулярно. Онлайн-йога по&nbsp;методу FYSM для осанки, поясницы и&nbsp;шеи.</p>
-
-      <div class="pills in d6">
-        <a class="pill pill--coral pill--tilt-r" href="#formats">один на&nbsp;один или вдвоём, 8&nbsp;занятий&nbsp;в&nbsp;месяц<span class="pill__ar" aria-hidden="true"><svg><use href="#arr"/></svg></span></a>
-        <a class="pill pill--yellow pill--tilt-l" href="#retreat">ретрит 29.12–02.01, Чиангмай<span class="pill__ar" aria-hidden="true"><svg><use href="#arr"/></svg></span></a>
-      </div>
-
-      <div class="cta in d7">
-        <a class="btn" href="https://t.me/Arissh10">записаться на&nbsp;пробное занятие <svg class="btn__ar" aria-hidden="true"><use href="#arr"/></svg></a>
-        <p class="cta__note">один на&nbsp;один со&nbsp;мной, $40
-          <svg class="cta__arrow" viewBox="0 0 80 50" aria-hidden="true"><path d="M76 40C56 44 30 40 14 18"/><path d="M8 28L13 16l12 2"/></svg>
-        </p>
-      </div>
+      <p class="more in d5">
+        <a href="#formats">Один на&nbsp;один или вдвоём, 8&nbsp;занятий в&nbsp;месяц</a>
+        <a href="#retreat">Ретрит 29.12–02.01 в&nbsp;Чиангмае<span class="more__cd"> · набор <span data-countdown>до&nbsp;15&nbsp;декабря</span></span></a>
+      </p>
     </div>
 
-    <div class="collage" aria-label="Фото Арины">
-      <figure class="ph ph--1"><img src="assets/vodopad.jpg" alt="Арина в асане у водопада" width="640" height="753"><i class="tape"></i></figure>
-      <figure class="ph ph--2"><img src="assets/stoyka.jpg" alt="Стойка на голове у храма" width="640" height="753"><i class="tape tape--r"></i></figure>
-      <figure class="ph ph--3"><img src="assets/most.jpg" alt="Прогиб под навесом у воды" width="640" height="753"><i class="tape"></i></figure>
-      <figure class="ph ph--4"><img src="assets/lestnica.jpg" alt="Равновесие на лестнице храма" width="640" height="753"><i class="tape tape--r"></i></figure>
-      <figure class="ph ph--me"><img src="assets/selfi.jpg" alt="Арина" width="480" height="565"><figcaption>это я</figcaption></figure>
-
-      <div class="burst">
-        <svg aria-hidden="true"><use href="#burst"/></svg>
-        <span class="burst__text">набор<br>на&nbsp;ретрит<br><b data-countdown>ещё 7 дней</b></span>
-      </div>
+    <div class="sky sky--win" aria-label="Фото Арины">
+      <figure class="win win--1 in d2"><div class="win__bar" aria-hidden="true"><span>стойка.jpg</span><i></i><i></i></div><img src="assets/stoyka.jpg" alt="Стойка на голове у храма" width="640" height="752"></figure>
+      <figure class="win win--2 in d3"><div class="win__bar" aria-hidden="true"><span>водопад.jpg</span><i></i><i></i></div><img src="assets/vodopad.jpg" alt="Арина в асане у водопада" width="640" height="752"></figure>
+      <figure class="win win--3 in d4"><div class="win__bar" aria-hidden="true"><span>это я.jpg</span><i></i><i></i></div><img src="assets/selfi.jpg" alt="Арина" width="480" height="564"></figure>
+      <span class="spark spark--1" data-p="0.7" aria-hidden="true"><svg><use href="#star"/></svg></span>
+      <span class="spark spark--2" data-p="1.2" aria-hidden="true"><svg><use href="#star"/></svg></span>
+      <span class="spark spark--3" data-p="0.5" aria-hidden="true"><svg><use href="#star"/></svg></span>
+      <span class="spark spark--4" data-p="1" aria-hidden="true"><svg><use href="#star"/></svg></span>
+      <span class="spark spark--5" data-p="0.8" aria-hidden="true"><svg><use href="#star"/></svg></span>
     </div>
   </div>
 </header>
-<div class="perf perf--pink" aria-hidden="true"></div>
 
 <main>
 
-<!-- ============ 2. С ЧЕМ ПРИХОДЯТ ============ -->
-<section class="sec sec--pink paper" id="requests">
-  <span class="spark spark--s1" aria-hidden="true"><svg><use href="#star"/></svg></span>
-  <span class="spark spark--s2" aria-hidden="true"><svg><use href="#star"/></svg></span>
+<!-- ============ 2. ЧТО ДАЁТ ЙОГА ============ -->
+<section class="sec" id="requests">
   <div class="wrap">
-    <p class="tag rv">узнаёте себя?</p>
+    <div class="head">
+    <p class="kick rv"><svg aria-hidden="true"><use href="#star"/></svg>узнаёте себя?</p>
     <h2 class="h2 rv">Что может дать йога</h2>
+    </div>
 
     <ol class="asks">
       <li class="ask ask--1 rv">
@@ -180,26 +152,23 @@
     </ol>
   </div>
 </section>
-<div class="perf perf--cream" aria-hidden="true"></div>
 
 <!-- ============ 3. ОБО МНЕ И FYSM ============ -->
-<section class="sec sec--cream paper" id="about">
-  <span class="spark spark--s3" aria-hidden="true"><svg><use href="#star"/></svg></span>
+<section class="sec sec--alt" id="about">
   <div class="wrap about">
-    <figure class="vidph rv">
+    <figure class="vid rv">
       <video src="assets/arina.mp4" poster="assets/arina-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Арина в асанах у водопада"></video>
-      <i class="tape"></i>
-      <figcaption class="hand-cap">практика у&nbsp;водопада</figcaption>
+      <figcaption>практика у&nbsp;водопада</figcaption>
     </figure>
 
     <div class="about__text">
-      <p class="tag rv">обо мне</p>
+      <p class="kick rv"><svg aria-hidden="true"><use href="#star"/></svg>обо мне</p>
       <h2 class="h2 h2--left rv">Я&nbsp;Арина,<br>тренер FYSM</h2>
-      <div class="facts rv">
-        <span class="pill pill--mint pill--tilt-l">4&nbsp;года в&nbsp;йоге</span>
-        <span class="pill pill--yellow pill--tilt-r">3&nbsp;года тренирую</span>
-        <span class="pill pill--sky pill--tilt-l">живу в&nbsp;Таиланде</span>
-      </div>
+      <ul class="facts rv">
+        <li><svg aria-hidden="true"><use href="#star"/></svg>4&nbsp;года в&nbsp;йоге</li>
+        <li><svg aria-hidden="true"><use href="#star"/></svg>3&nbsp;года тренирую</li>
+        <li><svg aria-hidden="true"><use href="#star"/></svg>живу в&nbsp;Таиланде</li>
+      </ul>
       <p class="rv">FYSM&nbsp;— методология Игоря Анатольевича Ковалёва: безопасная, эффективная и&nbsp;простая система йоги, адаптированная под современные запросы человека.</p>
       <p class="rv">Подходит и&nbsp;тем, кому не&nbsp;помогли массаж, зал или пилатес.</p>
 
@@ -210,15 +179,15 @@
     </div>
   </div>
 </section>
-<div class="perf perf--yellow" aria-hidden="true"></div>
 
 <!-- ============ 4. КЕЙСЫ ============ -->
-<section class="sec sec--yellow paper" id="cases">
-  <span class="spark spark--s4" aria-hidden="true"><svg><use href="#star"/></svg></span>
+<section class="sec" id="cases">
   <div class="wrap">
-    <p class="tag rv">до&nbsp;/ после</p>
+    <div class="head">
+    <p class="kick rv"><svg aria-hidden="true"><use href="#star"/></svg>до&nbsp;и&nbsp;после</p>
     <h2 class="h2 rv">Как меняется тело</h2>
     <p class="sub rv">Кейсы занимающихся по&nbsp;методологии FYSM.</p>
+    </div>
   </div>
 
   <div class="rail" id="rail" tabindex="0" aria-label="Кейсы, листайте вбок">
@@ -275,46 +244,46 @@
 
   <div class="wrap bridge rv">
     <p class="bridge__text">Хотите сначала попробовать сами? На&nbsp;платформе FYSM есть бесплатная практика, которую записал автор метода.</p>
-    <a class="btn btn--ghost" href="https://fysm.co/landing/arishasabirova/">открыть практику <svg class="btn__ar" aria-hidden="true"><use href="#arr"/></svg></a>
+    <a class="btn btn--ghost" href="https://fysm.co/landing/arishasabirova/">Открыть практику <svg class="btn__ar" aria-hidden="true"><use href="#arr"/></svg></a>
   </div>
 </section>
-<div class="perf perf--cream" aria-hidden="true"></div>
 
 <!-- ============ 5. ФОРМАТЫ И ЦЕНЫ ============ -->
-<section class="sec sec--cream paper" id="formats">
-  <span class="spark spark--s5" aria-hidden="true"><svg><use href="#star"/></svg></span>
+<section class="sec sec--alt" id="formats">
   <div class="wrap">
-    <p class="tag rv">форматы</p>
+    <div class="head">
+    <p class="kick rv"><svg aria-hidden="true"><use href="#star"/></svg>форматы</p>
     <h2 class="h2 rv">Как можно заниматься</h2>
     <p class="sub rv">По&nbsp;видеосвязи, из&nbsp;любой точки мира. Время подбираем вместе.</p>
+    </div>
 
     <div class="tickets">
-      <article class="ticket ticket--pink rv">
-        <span class="ticket__tag">больше всего внимания</span>
+      <article class="ticket ticket--gold rv">
+        <p class="ticket__tag">всё внимание вам</p>
         <h3>Индивидуально</h3>
         <p class="ticket__for">один на&nbsp;один</p>
         <ul>
-          <li>8&nbsp;занятий в&nbsp;месяц, 2&nbsp;раза в&nbsp;неделю</li>
-          <li>диагностика осанки на&nbsp;первом занятии</li>
-          <li>программа под ваше тело и&nbsp;запрос</li>
-          <li>на&nbsp;связи между занятиями</li>
+          <li>8&nbsp;занятий в&nbsp;месяц, по&nbsp;2&nbsp;в&nbsp;неделю</li>
+          <li>на&nbsp;первом занятии смотрю осанку</li>
+          <li>занятия строю под ваше тело и&nbsp;запрос</li>
+          <li>отвечаю на&nbsp;вопросы между занятиями</li>
         </ul>
         <p class="price">$400<small>в&nbsp;месяц</small></p>
       </article>
-      <article class="ticket ticket--mint rv">
-        <span class="ticket__tag">вдвоём веселее</span>
+      <article class="ticket ticket--pink rv">
+        <p class="ticket__tag">вдвоём веселее</p>
         <h3>Сплит</h3>
         <p class="ticket__for">до&nbsp;2&nbsp;человек</p>
         <ul>
           <li>на&nbsp;одно время, с&nbsp;похожим запросом по&nbsp;телу</li>
-          <li>8&nbsp;занятий в&nbsp;месяц, 2&nbsp;раза в&nbsp;неделю</li>
-          <li>программа под ваш общий запрос</li>
-          <li>вижу и&nbsp;поправляю каждого</li>
+          <li>8&nbsp;занятий в&nbsp;месяц, по&nbsp;2&nbsp;в&nbsp;неделю</li>
+          <li>занятия под ваш общий запрос</li>
+          <li>слежу за&nbsp;техникой у&nbsp;обоих</li>
         </ul>
         <p class="price">$250<small>с&nbsp;человека в&nbsp;месяц</small></p>
       </article>
-      <article class="ticket ticket--yellow rv">
-        <span class="ticket__tag">с&nbsp;чего начать</span>
+      <article class="ticket ticket--lime rv">
+        <p class="ticket__tag">с&nbsp;чего начать</p>
         <h3>Пробное</h3>
         <p class="ticket__for">первое занятие один на&nbsp;один</p>
         <ul>
@@ -327,33 +296,25 @@
     </div>
 
     <div class="formats__cta rv">
-      <a class="btn" href="https://t.me/Arissh10">записаться в&nbsp;Telegram <svg class="btn__ar" aria-hidden="true"><use href="#arr"/></svg></a>
-      <p class="hand-note">напишите, какой формат интересен, и&nbsp;подберём время</p>
+      <a class="btn" href="https://t.me/Arissh10">Записаться в&nbsp;Telegram</a>
+      <p class="note">напишите, какой формат интересен, и&nbsp;подберём время</p>
     </div>
   </div>
 </section>
-<div class="perf perf--night" aria-hidden="true"></div>
 
 <!-- ============ 6. РЕТРИТ ============ -->
-<section class="sec sec--night" id="retreat">
-  <span class="spark spark--s6" aria-hidden="true"><svg><use href="#star"/></svg></span>
-  <span class="spark spark--s7" aria-hidden="true"><svg><use href="#star"/></svg></span>
+<section class="sec sec--retreat" id="retreat">
+  <span class="spark spark--r1" aria-hidden="true"><svg><use href="#star"/></svg></span>
+  <span class="spark spark--r2" aria-hidden="true"><svg><use href="#star"/></svg></span>
   <div class="wrap retreat">
     <div class="retreat__head">
-      <p class="tag tag--light rv">новогодний ретрит с&nbsp;командой YogaCult</p>
+      <p class="kick rv"><svg aria-hidden="true"><use href="#star"/></svg>новогодний ретрит с&nbsp;командой YogaCult</p>
       <h2 class="h2 h2--left rv">Йога-ретрит в&nbsp;Таиланде</h2>
-      <div class="facts rv">
-        <span class="pill pill--orange pill--tilt-l">29&nbsp;декабря&nbsp;— 2&nbsp;января</span>
-        <span class="pill pill--violet pill--tilt-r">Чиангмай</span>
-      </div>
+      <p class="when rv">29&nbsp;декабря&nbsp;— 2&nbsp;января<span class="when__place"><svg aria-hidden="true"><use href="#star"/></svg>Чиангмай</span></p>
 
       <div class="cd rv" aria-live="polite">
         <p class="cd__label">до&nbsp;конца набора</p>
-        <div class="cd__boxes">
-          <div><b data-cd="d">7</b><small data-cd-l="d">дней</small></div>
-          <div><b data-cd="h">0</b><small data-cd-l="h">часов</small></div>
-          <div><b data-cd="m">0</b><small data-cd-l="m">минут</small></div>
-        </div>
+        <p class="cd__line"><b data-cd="d">5</b> <small data-cd-l="d">дней</small> <b data-cd="h">0</b> <small data-cd-l="h">часов</small> <b data-cd="m">0</b> <small data-cd-l="m">минут</small></p>
       </div>
 
       <div class="meta rv">
@@ -361,8 +322,8 @@
         <div><b>$540</b><span>бронь места</span></div>
       </div>
 
-      <a class="btn rv" href="https://t.me/Arissh10">забронировать место <svg class="btn__ar" aria-hidden="true"><use href="#arr"/></svg></a>
-      <p class="hand-note hand-note--light rv">напишите мне «ретрит» в&nbsp;Telegram</p>
+      <a class="btn rv" href="https://t.me/Arissh10">Забронировать место</a>
+      <p class="note rv">в&nbsp;Telegram, со&nbsp;словом «ретрит»</p>
     </div>
 
     <figure class="arch rv">
@@ -394,33 +355,33 @@
   </div>
 
   <div class="gal" aria-label="Фото с ретритов и отеля, листайте вбок">
-    <figure><img src="assets/r-vodopad.jpg" alt="Практика у водопада" loading="lazy" width="600" height="800"><figcaption class="pill pill--yellow">водопады</figcaption></figure>
-    <figure><img src="assets/r-gazon.jpg" alt="Практика на газоне" loading="lazy" width="600" height="800"><figcaption class="pill pill--mint">практики на&nbsp;природе</figcaption></figure>
-    <figure><img src="assets/h-otel.jpg" alt="Отель Tweechol Botanical Garden" loading="lazy" width="600" height="800"><figcaption class="pill pill--pink">резорт</figcaption></figure>
-    <figure><img src="assets/r-praktika.jpg" alt="Общая практика" loading="lazy" width="600" height="800"><figcaption class="pill pill--orange">йога 2&nbsp;раза в&nbsp;день</figcaption></figure>
-    <figure><img src="assets/h-sad.jpg" alt="Ботанический сад отеля" loading="lazy" width="600" height="800"><figcaption class="pill pill--sky">ботанический сад</figcaption></figure>
-    <figure><img src="assets/r-bassejn.jpg" alt="Бассейн" loading="lazy" width="600" height="800"><figcaption class="pill pill--violet">бассейн</figcaption></figure>
-    <figure><img src="assets/h-dom.jpg" alt="Тайский дом на территории" loading="lazy" width="600" height="800"><figcaption class="pill pill--yellow">тайская архитектура</figcaption></figure>
-    <figure><img src="assets/h-nomer.jpg" alt="Номер в отеле" loading="lazy" width="600" height="800"><figcaption class="pill pill--mint">номера</figcaption></figure>
+    <figure><img src="assets/r-vodopad.jpg" alt="Практика у водопада" loading="lazy" width="600" height="800"><figcaption>у&nbsp;водопада</figcaption></figure>
+    <figure><img src="assets/r-gazon.jpg" alt="Практика на газоне" loading="lazy" width="600" height="800"><figcaption>практика на&nbsp;траве</figcaption></figure>
+    <figure><img src="assets/h-otel.jpg" alt="Отель Tweechol Botanical Garden" loading="lazy" width="600" height="800"><figcaption>резорт</figcaption></figure>
+    <figure><img src="assets/r-praktika.jpg" alt="Общая практика" loading="lazy" width="600" height="800"><figcaption>йога 2&nbsp;раза в&nbsp;день</figcaption></figure>
+    <figure><img src="assets/h-sad.jpg" alt="Ботанический сад отеля" loading="lazy" width="600" height="800"><figcaption>ботанический сад</figcaption></figure>
+    <figure><img src="assets/r-bassejn.jpg" alt="Бассейн" loading="lazy" width="600" height="800"><figcaption>бассейн</figcaption></figure>
+    <figure><img src="assets/h-dom.jpg" alt="Тайский дом на территории" loading="lazy" width="600" height="800"><figcaption>тайская архитектура</figcaption></figure>
+    <figure><img src="assets/h-nomer.jpg" alt="Номер в отеле" loading="lazy" width="600" height="800"><figcaption>номера</figcaption></figure>
   </div>
 
   <div class="wrap">
     <p class="fine rv">Ретрит пройдёт в&nbsp;курорт-отеле среди тропической природы и&nbsp;ботанического сада Tweechol Botanical Garden. В&nbsp;стоимость входят программа, проживание, питание, трансфер и&nbsp;экскурсии. Авиабилеты оплачиваются отдельно.</p>
   </div>
 </section>
-<div class="perf perf--mint" aria-hidden="true"></div>
 
 <!-- ============ 7. СТАТЬ ТРЕНЕРОМ ============ -->
-<section class="sec sec--mint paper" id="trainer">
-  <span class="spark spark--t1" aria-hidden="true"><svg><use href="#star"/></svg></span>
+<section class="sec sec--alt" id="trainer">
   <div class="wrap">
-    <p class="tag rv">для тех, кто хочет в&nbsp;профессию</p>
-    <h2 class="h2 h2--wide rv">Стать тренером FYSM</h2>
+    <div class="head">
+    <p class="kick rv"><svg aria-hidden="true"><use href="#star"/></svg>если хотите преподавать</p>
+    <h2 class="h2 rv">Стать тренером FYSM</h2>
+    </div>
     <div class="story rv">
-          <i class="tape" aria-hidden="true"></i>
-          <p>Я&nbsp;из&nbsp;маленького города в&nbsp;Казахстане. Работала в&nbsp;магазине одежды и&nbsp;в&nbsp;продуктовом по&nbsp;10–12 часов и&nbsp;не&nbsp;могла найти дело по&nbsp;душе. Всё началось с&nbsp;простой тренировки на&nbsp;коврике дома. Потом я&nbsp;решила стать тренером, переехала в&nbsp;Таиланд, работаю с&nbsp;ретритами FYSM, путешествую и&nbsp;открываю новые&nbsp;страны.</p>
-        </div>
-        <p class="sub rv">По&nbsp;методологии уже преподают больше 300&nbsp;тренеров в&nbsp;разных странах. Если хотите тоже, подскажу, с&nbsp;чего&nbsp;начать.</p>
+      <svg class="story__star" aria-hidden="true"><use href="#star"/></svg>
+      <p>Я&nbsp;из&nbsp;маленького города в&nbsp;Казахстане. Работала в&nbsp;магазине одежды и&nbsp;в&nbsp;продуктовом по&nbsp;10–12 часов и&nbsp;не&nbsp;могла найти дело по&nbsp;душе. Всё началось с&nbsp;простой тренировки на&nbsp;коврике дома. Потом я&nbsp;решила стать тренером, переехала в&nbsp;Таиланд, работаю с&nbsp;ретритами FYSM, путешествую и&nbsp;открываю новые&nbsp;страны.</p>
+    </div>
+    <p class="sub rv">По&nbsp;методологии уже преподают больше 300&nbsp;тренеров в&nbsp;разных странах. Если хотите тоже, напишите&nbsp;— расскажу, как устроено обучение.</p>
 
     <ol class="asks asks--3">
       <li class="ask ask--1 rv">
@@ -443,78 +404,74 @@
     </ol>
 
     <div class="formats__cta rv">
-      <a class="btn" href="https://t.me/Arissh10">хочу стать тренером <svg class="btn__ar" aria-hidden="true"><use href="#arr"/></svg></a>
-      <p class="hand-note">напишите мне «тренер» в&nbsp;Telegram</p>
+      <a class="btn" href="https://t.me/Arissh10">Хочу стать тренером</a>
+      <p class="note">в&nbsp;Telegram, со&nbsp;словом «тренер»</p>
     </div>
   </div>
 </section>
-<div class="perf perf--pink" aria-hidden="true"></div>
 
 <!-- ============ 8. ЧАСТЫЕ ВОПРОСЫ ============ -->
-<section class="sec sec--pink paper" id="faq">
-  <span class="spark spark--q1" aria-hidden="true"><svg><use href="#star"/></svg></span>
-  <span class="spark spark--q2" aria-hidden="true"><svg><use href="#star"/></svg></span>
+<section class="sec" id="faq">
   <div class="wrap">
-    <p class="tag rv">вопросы</p>
+    <div class="head">
+    <p class="kick rv"><svg aria-hidden="true"><use href="#star"/></svg>вопросы</p>
     <h2 class="h2 rv">Что обычно спрашивают</h2>
+    </div>
     <div class="faq">
       <details class="faq__item rv">
-        <summary><span class="faq__q">Я совсем негибкая. Мне можно?</span><span class="faq__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="faq__h" d="M5 12.3c4.7-.5 9.3-.6 14-.2"/><path class="faq__v" d="M12.2 5c-.3 4.7-.3 9.3.1 14"/></svg></span></summary>
+        <summary><span class="faq__q">Я совсем негибкая. Мне можно?</span><span class="faq__ic" aria-hidden="true"></span></summary>
         <div class="faq__a"><p>Да. Ко&nbsp;мне приходят и&nbsp;с&nbsp;«деревянным» телом после фитнеса и&nbsp;бега, и&nbsp;чтобы безопасно вернуться к&nbsp;движению после перерыва, родов или травмы.</p></div>
       </details>
       <details class="faq__item rv">
-        <summary><span class="faq__q">Как проходят занятия?</span><span class="faq__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="faq__h" d="M5 12.3c4.7-.5 9.3-.6 14-.2"/><path class="faq__v" d="M12.2 5c-.3 4.7-.3 9.3.1 14"/></svg></span></summary>
+        <summary><span class="faq__q">Как проходят занятия?</span><span class="faq__ic" aria-hidden="true"></span></summary>
         <div class="faq__a"><p>Онлайн по&nbsp;видеосвязи, из&nbsp;любой точки мира: один на&nbsp;один или вдвоём с&nbsp;человеком с&nbsp;похожим запросом. Время подбираем вместе.</p></div>
       </details>
       <details class="faq__item rv">
-        <summary><span class="faq__q">Когда будет результат?</span><span class="faq__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="faq__h" d="M5 12.3c4.7-.5 9.3-.6 14-.2"/><path class="faq__v" d="M12.2 5c-.3 4.7-.3 9.3.1 14"/></svg></span></summary>
+        <summary><span class="faq__q">Когда будет результат?</span><span class="faq__ic" aria-hidden="true"></span></summary>
         <div class="faq__a"><p>Боль в&nbsp;спине обычно уходит за&nbsp;2–3&nbsp;месяца, если заниматься регулярно. Это не&nbsp;волшебная таблетка, но&nbsp;у&nbsp;тех, кто занимается, результат есть.</p></div>
       </details>
       <details class="faq__item rv">
-        <summary><span class="faq__q">У меня сколиоз. С&nbsp;ним можно?</span><span class="faq__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="faq__h" d="M5 12.3c4.7-.5 9.3-.6 14-.2"/><path class="faq__v" d="M12.2 5c-.3 4.7-.3 9.3.1 14"/></svg></span></summary>
+        <summary><span class="faq__q">У меня сколиоз. С&nbsp;ним можно?</span><span class="faq__ic" aria-hidden="true"></span></summary>
         <div class="faq__a"><p>Да, это один из&nbsp;частых запросов. Один из&nbsp;<a href="#cases">кейсов на&nbsp;этой странице</a>&nbsp;— как раз путь от&nbsp;сколиоза к&nbsp;ровной осанке.</p></div>
       </details>
       <details class="faq__item rv">
-        <summary><span class="faq__q">Чем FYSM отличается от&nbsp;обычной йоги или пилатеса?</span><span class="faq__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="faq__h" d="M5 12.3c4.7-.5 9.3-.6 14-.2"/><path class="faq__v" d="M12.2 5c-.3 4.7-.3 9.3.1 14"/></svg></span></summary>
+        <summary><span class="faq__q">Чем FYSM отличается от&nbsp;обычной йоги или пилатеса?</span><span class="faq__ic" aria-hidden="true"></span></summary>
         <div class="faq__a"><p>FYSM&nbsp;— методология Игоря Анатольевича Ковалёва. Он&nbsp;сам восстановился йогой после травмы позвоночника и&nbsp;годами выстраивал систему так, чтобы человек обязательно пришёл к&nbsp;результату. Поэтому ко&nbsp;мне приходят и&nbsp;те, кому не&nbsp;помогли массаж, зал или пилатес.</p></div>
       </details>
       <details class="faq__item rv">
-        <summary><span class="faq__q">Чем пробное занятие отличается от&nbsp;бесплатной практики?</span><span class="faq__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="faq__h" d="M5 12.3c4.7-.5 9.3-.6 14-.2"/><path class="faq__v" d="M12.2 5c-.3 4.7-.3 9.3.1 14"/></svg></span></summary>
+        <summary><span class="faq__q">Чем пробное занятие отличается от&nbsp;бесплатной практики?</span><span class="faq__ic" aria-hidden="true"></span></summary>
         <div class="faq__a"><p>Пробное&nbsp;— тренировка со&nbsp;мной один на&nbsp;один: по&nbsp;ходу поправляю асаны, технику и&nbsp;дыхание. Стоит $40. Бесплатная практика&nbsp;— запись на&nbsp;платформе FYSM: там вы&nbsp;занимаетесь сами, без тренера рядом.</p></div>
       </details>
       <details class="faq__item rv">
-        <summary><span class="faq__q">Что такое бесплатная практика?</span><span class="faq__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="faq__h" d="M5 12.3c4.7-.5 9.3-.6 14-.2"/><path class="faq__v" d="M12.2 5c-.3 4.7-.3 9.3.1 14"/></svg></span></summary>
+        <summary><span class="faq__q">Что такое бесплатная практика?</span><span class="faq__ic" aria-hidden="true"></span></summary>
         <div class="faq__a"><p>Практики на&nbsp;платформе FYSM, которые записал сам автор метода. Занимаетесь сами, в&nbsp;своём графике. Открываются в&nbsp;Telegram-боте FYSM: на&nbsp;<a href="https://fysm.co/landing/arishasabirova/">странице FYSM</a> отметьте галочку согласия и&nbsp;нажмите «Присоединиться».</p><p>Если вы&nbsp;пришли по&nbsp;моей ссылке, я&nbsp;увижу это и&nbsp;смогу вам написать.</p></div>
       </details>
       <details class="faq__item rv">
-        <summary><span class="faq__q">Как записаться на&nbsp;занятия со&nbsp;мной?</span><span class="faq__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="faq__h" d="M5 12.3c4.7-.5 9.3-.6 14-.2"/><path class="faq__v" d="M12.2 5c-.3 4.7-.3 9.3.1 14"/></svg></span></summary>
+        <summary><span class="faq__q">Как записаться на&nbsp;занятия со&nbsp;мной?</span><span class="faq__ic" aria-hidden="true"></span></summary>
         <div class="faq__a"><p>Напишите мне в&nbsp;<a href="https://t.me/Arissh10">Telegram @Arissh10</a>: договоримся о&nbsp;формате и&nbsp;времени. Начать можно с&nbsp;пробного занятия за&nbsp;$40.</p></div>
       </details>
     </div>
   </div>
 </section>
-<div class="perf perf--lime" aria-hidden="true"></div>
 
 <!-- ============ 9. ФИНАЛ ============ -->
-<section class="sec sec--lime paper final" id="start">
-  <span class="spark spark--f1" aria-hidden="true"><svg><use href="#star"/></svg></span>
-  <span class="spark spark--f2" aria-hidden="true"><svg><use href="#star"/></svg></span>
-  <span class="spark spark--f3" aria-hidden="true"><svg><use href="#star"/></svg></span>
+<section class="sec final pat-stars" id="start">
   <div class="wrap">
-    <p class="hand final__hand rv">с&nbsp;чего начать?</p>
-    <h2 class="h2 final__title rv">Начните<br>с&nbsp;пробного занятия</h2>
+    <div class="final__card">
+    <h2 class="h2 final__title rv">Начните<br>с&nbsp;<span class="gold">пробного занятия</span></h2>
     <p class="sub rv">Один на&nbsp;один со&nbsp;мной, $40. Напишите в&nbsp;Telegram, и&nbsp;подберём время.</p>
-    <a class="btn rv" href="https://t.me/Arissh10">записаться на&nbsp;пробное занятие <svg class="btn__ar" aria-hidden="true"><use href="#arr"/></svg></a>
+    <a class="btn rv" href="https://t.me/Arissh10">Записаться на&nbsp;пробное занятие</a>
     <p class="final__alt rv">или <a href="https://fysm.co/landing/arishasabirova/">попробуйте бесплатную практику с&nbsp;платформы FYSM</a></p>
+    </div>
   </div>
 </section>
 
 </main>
 
 <footer class="foot">
-  <a href="https://instagram.com/arisooul">Instagram @arisooul</a>
-  <a href="https://t.me/yogakrutovache">канал ARINA YOGA EVERY DAY</a>
-  <a href="https://t.me/Arissh10">Telegram @Arissh10</a>
+  <a class="soc" href="https://instagram.com/arisooul"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="dot" cx="17.3" cy="6.7" r="1"/></svg><span>Instagram @arisooul</span></a>
+  <a class="soc" href="https://t.me/yogakrutovache"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4.5 3.6 11.2c-.9.4-.9 1.6 0 1.9l4.3 1.4 1.7 5.2c.2.7 1.1.9 1.6.4l2.5-2.4 4.4 3.2c.6.4 1.4.1 1.6-.6L22.3 5.8c.2-.9-.6-1.6-1.3-1.3Z"/><path d="m8 14.4 9.4-6.6-6.9 8"/></svg><span>канал ARINA YOGA EVERY DAY</span></a>
+  <a class="soc" href="https://t.me/Arissh10"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4.5 3.6 11.2c-.9.4-.9 1.6 0 1.9l4.3 1.4 1.7 5.2c.2.7 1.1.9 1.6.4l2.5-2.4 4.4 3.2c.6.4 1.4.1 1.6-.6L22.3 5.8c.2-.9-.6-1.6-1.3-1.3Z"/><path d="m8 14.4 9.4-6.6-6.9 8"/></svg><span>Telegram @Arissh10</span></a>
 </footer>
 
 <script src="script.js"></script>
